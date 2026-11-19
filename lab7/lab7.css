@@ -1,0 +1,92 @@
+[hidden] { display: none !important; }
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #ecf0f1;
+    font-size: 14px;
+}
+
+.user-profile .btn-logout {
+    font: inherit;
+    margin-left: 0; 
+}
+
+.user-profile a.btn-primary {
+    background-color: #3498db;
+    color: #fff;
+    padding: 8px 15px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.user-profile a.btn-primary:hover {
+    background-color: #2980b9;
+}
+
+button.btn-primary,
+button.btn-secondary {
+    font: inherit;
+}
+
+button.btn-secondary:hover { background-color: #7f8c8d; }
+
+form.filters {
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+form.filters input[type="search"] {
+    min-width: 220px;
+}
+
+.filters .filter-check {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.modal textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font: inherit;
+    font-weight: normal;
+    resize: vertical;
+}
+
+.user-form {
+    margin: 0 auto 20px;
+}
+
+.form-error {
+    color: #c0392b;
+    font-size: 14px;
+    min-height: 18px;
+    margin: 6px 0;
+}
+
+.btn-page:disabled,
+.btn-delete:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-page:hover:not(:disabled) {
+    background-color: #ecf0f1;
+}
+
+.btn-delete:hover:not(:disabled) {
+    background-color: #c0392b;
+}
+
+#page-info {
+    font-size: 14px;
+    color: #2c3e50;
+}
