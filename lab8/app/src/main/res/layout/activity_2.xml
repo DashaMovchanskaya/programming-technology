@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootScroll2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:id="@+id/containerAnimated"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="График и история: y = a*b + x*sin(x)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Текущие параметры и результат -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:background="#F2F4F8"
+            android:layout_marginBottom="12dp">
+
+            <ImageView
+                android:id="@+id/ivStatus"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:src="@android:drawable/ic_dialog_info"
+                android:contentDescription="Индикатор результата"
+                android:layout_marginEnd="10dp" />
+
+            <TextView
+                android:id="@+id/tvSummary"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Параметры не переданы"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <!-- Список (Spinner): выбор диапазона x для графика -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Диапазон по оси X (свайп влево/вправо по графику меняет масштаб):"
+            android:textSize="13sp"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerRange"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Графика: кастомный View с отрисовкой функции -->
+        <com.example.lab8.FunctionGraphView
+            android:id="@+id/graphView"
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvGestureHint"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Жест: свайп влево/вправо — масштаб, двойной тап — анимация"
+            android:textSize="12sp"
+            android:gravity="center"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Кнопка запуска анимации -->
+        <Button
+            android:id="@+id/btnPlayAnim"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Анимировать график"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Список (ListView): история расчётов -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="История вычислений:"
+            android:textSize="15sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <ListView
+            android:id="@+id/lvHistory"
+            android:layout_width="match_parent"
+            android:layout_height="160dp"
+            android:nestedScrollingEnabled="true" />
+
+    </LinearLayout>
+</ScrollView>

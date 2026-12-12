@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вычисление: y = a*b + x*Sin(x)"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etA"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите a (число)"
+            android:inputType="numberDecimal|numberSigned" />
+
+        <EditText
+            android:id="@+id/etB"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите b (число)"
+            android:inputType="numberDecimal|numberSigned" />
+
+        <EditText
+            android:id="@+id/etX"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Введите x (число)"
+            android:inputType="numberDecimal|numberSigned" />
+
+        <CheckBox
+            android:id="@+id/cbRound"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Округлить результат до 2 знаков" />
+
+        <RadioGroup
+            android:id="@+id/rgMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="8dp">
+            <RadioButton
+                android:id="@+id/rbRad"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Радианы"
+                android:checked="true"/>
+            <RadioButton
+                android:id="@+id/rbDeg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Градусы"/>
+        </RadioGroup>
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Вычислить"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:id="@+id/tvResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Результат: "
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:gravity="center"/>
+
+        <Button
+            android:id="@+id/btnGoToActivity2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Перейти на 2-ю страницу (Бонусы)"
+            android:layout_marginTop="32dp"/>
+
+    </LinearLayout>
+</ScrollView>
